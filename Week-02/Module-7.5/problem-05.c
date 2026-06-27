@@ -1,0 +1,23 @@
+#include<stdio.h>
+#include<limits.h>
+int main()
+{
+     int n;
+     scanf("%d",&n);
+     int a[n],i,pos=0;;
+     int min = INT_MAX;
+     for(i=0;i<n;i++)
+     {
+        scanf("%d",&a[i]);
+     }
+     for(i=0;i<n;i++)
+     {
+        if(a[i]<min)
+        {
+            min=a[i];
+            pos=i+1;
+        }
+     }
+     printf("%d %d",min,pos);
+    return 0;
+}

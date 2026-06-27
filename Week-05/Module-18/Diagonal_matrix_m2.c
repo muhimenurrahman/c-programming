@@ -1,0 +1,47 @@
+#include<stdio.h>
+int main()
+{
+     int i,j,row,col;
+     scanf("%d %d",&row,&col);
+     if(row==col)
+     {
+      int a[row][col];
+      for(i=0;i<row;i++)
+      {
+        for(j=0;j<col;j++)
+        {
+            scanf("%d",&a[i][j]);
+        }
+      }
+      
+      int flag=1;
+      for(i=0;i<row;i++)
+      {
+        for(j=0;j<col;j++)
+        {
+            if(i==j)
+            {
+                continue;
+            }
+            if(i!=j)
+            {
+               if(a[i][j]!=0)
+               flag=0;
+            }
+        }
+      }
+      if(flag==1)
+      {
+        printf("Diagonal Matrix");
+      }
+      else
+      {
+        printf("Not Diagonal Matrix");
+      }
+    }
+     else
+     {
+        printf("Not Square Matrix");
+     }
+    return 0;
+}
